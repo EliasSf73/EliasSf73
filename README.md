@@ -11,7 +11,7 @@ I am particularly interested in how generative models learn representations and 
 ### Generative models
 
 - [Diffusion and Flow Models](https://github.com/EliasSf73/diffusion-and-flow-models): notes and derivations from scratch.
-- [Flow-based image generation](https://github.com/EliasSf73/Flow-Based-Generative-Model-Simpsons-Dataset): flow matching, EDM and consistency training. I worked on this project with my brother Gadisa.
+- [Flow-based image generation](https://github.com/EliasSf73/Flow-Based-Generative-Model-Simpsons-Dataset): flow matching, EDM and consistency training. I worked on this project with [Gadisa Firisa](https://github.com/gadisa-firisa).
 - [Variance-preserving diffusion](https://github.com/EliasSf73/Variance-Preserving-Diffusion): v-parameterization and few-step DDIM sampling.
 
 Both image generation projects use the KAIST course framework.
