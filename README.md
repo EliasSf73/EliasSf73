@@ -1,7 +1,7 @@
 # [Elias Firisa](https://www.linkedin.com/in/elias-firisa-4ba178231/)
 
 
-I graduated from [KAIST](https://www.kaist.ac.kr/en/) with a degree in Brain and Cognitive Sciences and currently work as an AI engineer. My interests are probablistic generative models, computational neuroscience and statistical machine learning.
+I graduated from [KAIST](https://www.kaist.ac.kr/en/) with a degree in Brain and Cognitive Sciences and currently work as an AI engineer. My interests are probabilistic generative models, computational neuroscience and statistical machine learning.
 
 I am particularly interested in how generative models learn representations and when they generalize or memorize the training data. I also study sparse coding, predictive coding and neural dynamics.
 
