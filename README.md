@@ -1,10 +1,10 @@
 # Elias Firisa
 
-I graduated from KAIST with a degree in Brain and Cognitive Sciences and currently work as an AI engineer. My interests are computational neuroscience, statistical machine learning and generative models.
+I graduated from KAIST with a degree in Brain and Cognitive Sciences and currently work as an AI engineer. My interests are computational neuroscience, statistical machine learning and probablistic generative models.
 
 I am particularly interested in how generative models learn representations and when they generalize or memorize the training data. I also study sparse coding, predictive coding and neural dynamics.
 
-[Website](https://elias-firisa-webiste.vercel.app) | [Study notes](https://eliassf73.github.io/diffusion-and-flow-models/) | [YouTube](https://www.youtube.com/playlist?list=PLevbemcX-rzk)
+[Website](https://eliassf73.github.io/elias-firisa-website/) | [Study notes](https://eliassf73.github.io/diffusion-and-flow-models/) | [YouTube](https://www.youtube.com/playlist?list=PLevbemcX-rzk)
 
 ## Selected projects
 
