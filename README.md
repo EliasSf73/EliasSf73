@@ -1,6 +1,6 @@
 # Elias Firisa
 
-I graduated from KAIST with a degree in Brain and Cognitive Sciences and currently work as an AI engineer. My interests are computational neuroscience, statistical machine learning and probablistic generative models.
+I graduated from [KAIST](https://www.kaist.ac.kr/en/) with a degree in Brain and Cognitive Sciences and currently work as an AI engineer. My interests are probablistic generative models, computational neuroscience and statistical machine learning.
 
 I am particularly interested in how generative models learn representations and when they generalize or memorize the training data. I also study sparse coding, predictive coding and neural dynamics.
 
@@ -14,7 +14,7 @@ I am particularly interested in how generative models learn representations and 
 - [Flow-based image generation](https://github.com/EliasSf73/Flow-Based-Generative-Model-Simpsons-Dataset): flow matching, EDM and consistency training. I worked on this project with [Gadisa Firisa](https://github.com/gadisa-firisa).
 - [Variance-preserving diffusion](https://github.com/EliasSf73/Variance-Preserving-Diffusion): v-parameterization and few-step DDIM sampling.
 
-Both image generation projects use the KAIST course framework.
+Both image generation projects use the [KAIST](https://www.kaist.ac.kr/en/) course framework.
 
 ### Neuroscience and mathematical modeling
 
